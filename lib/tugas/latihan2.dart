@@ -27,7 +27,6 @@ class Tugas1 extends StatelessWidget {
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Card Earnings
             Container(
               width: 225,
               height: 250,
@@ -66,11 +65,8 @@ class Tugas1 extends StatelessWidget {
             ),
 
             const SizedBox(width: 16),
-
-            // Column Right (Rank + Projects)
             Column(
               children: [
-                // Rank Card
                 Container(
                   width: 210,
                   height: 90,
@@ -117,10 +113,7 @@ class Tugas1 extends StatelessWidget {
                     ],
                   ),
                 ),
-
                 const SizedBox(height: 25),
-
-                // Projects Card
                 Container(
                   width: 210,
                   height: 135,
