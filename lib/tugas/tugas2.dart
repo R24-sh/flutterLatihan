@@ -51,7 +51,7 @@ class tugas12 extends StatelessWidget {
                         child: Transform.translate(
                           offset: const Offset(0, -10),
                           child: Image.asset(
-                            "gambar/001.png",
+                            "Gambar/masjid.png",
                             height: 200,
                             width: double.infinity,
                             fit: BoxFit.fitWidth,
@@ -65,9 +65,9 @@ class tugas12 extends StatelessWidget {
             ),
             Positioned(
               bottom: 30,
-              right: -25,
+              right: -10,
               child: Image.asset(
-                "gambar/002.png",
+                "Gambar/anak.png",
                 height: 300,
                 fit: BoxFit.contain,
               ),
