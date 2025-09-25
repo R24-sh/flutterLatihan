@@ -25,7 +25,9 @@ class quizz extends StatelessWidget {
             Container(
               width: double.infinity,
               padding: EdgeInsets.all(16),
-            decoration: BoxDecoration(color: const Color.fromARGB(255, 134, 6, 154),
+            decoration: BoxDecoration(
+              //color: const Color.fromARGB(255, 55, 14, 61),
+            gradient: LinearGradient(colors:[const Color.fromARGB(232, 16, 16, 16), const Color.fromARGB(255, 213, 32, 174)]),
             borderRadius: BorderRadius.circular(10),
             ),
             child: Column(
@@ -42,6 +44,22 @@ class quizz extends StatelessWidget {
             Container(
               width: double.infinity,
               padding: EdgeInsets.all(16),
+              decoration: BoxDecoration(
+                color: const Color.fromARGB(255, 127, 148, 159), 
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: Center(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text("You Are Great", style: TextStyle(color: Colors.blue),
+                    ),
+                    Text("Keep It Up\nStick To Your Plan")
+                  ],
+                ),
+              ),
+
+
             )
           ],
         ),
